@@ -185,6 +185,34 @@ const Portfolio = () => {
                         contributions: "Atuei como desenvolvedor full stack responsável por criar tanto a interface quanto a lógica de negócio da aplicação. No frontend, desenvolvi uma interface moderna e totalmente responsiva utilizando React e Tailwind CSS, criando componentes reutilizáveis como dashboard de gerenciamento com cards informativos, tabelas dinâmicas com funcionalidades de filtro, ordenação e paginação, formulários complexos com validação em tempo real, e modais para ações específicas. No backend, trabalhei com Express.js e Prisma ORM para criar rotas REST, implementar a camada de acesso aos dados, gerenciar transações e garantir validações de negócio. Também contribuí na integração entre as camadas através do Axios para requisições HTTP.",
                         hardSkills: "Construção de interfaces dinâmicas e responsivas com React, utilizando hooks (useState, useEffect, useContext) e componentização eficiente, estilização moderna e utilitária com Tailwind CSS, integração com APIs REST usando Axios para requisições HTTP assíncronas, desenvolvimento de rotas e middlewares com Express.js, modelagem e manipulação de dados com Prisma ORM, validações tanto no frontend quanto no backend, implementação de filtros dinâmicos e ordenação de dados, gerenciamento de estado da aplicação.",
                         softSkills: "Persistência e determinação para superar desafios técnicos e organizacionais, capacidade de trabalho em equipe mesmo em contextos difíceis, gestão autônoma de tempo e prioridades para manter entregas dentro do prazo, flexibilidade para se adaptar a mudanças de requisitos durante as sprints, comunicação efetiva para alinhamento de expectativas, proatividade na identificação e resolução de problemas antes que se tornem impedimentos críticos, resiliência diante de dificuldades de integração da equipe."
+                    },
+                    {
+                        id: "gridsight",
+                        title: "GridSight",
+                        subtitle: "Planejamento de Cobertura de Radiofrequência para Redes de Sensores em Sistemas de Distribuição de Energia",
+                        description: "Plataforma que posiciona o menor número de gateways de rádio usando a infraestrutura existente da rede elétrica, com dados reais da BDGD/ANEEL, relevo SRTM e mapa interativo.",
+                        partner: "Tecsys",
+                        period: "2026-2",
+                        role: "Desenvolvedor Full-Stack, Flutter e Spring Boot",
+                        mediaType: "banner",
+                        media: [
+                            "/gridsight.png"
+                        ],
+                        technologies: [
+                            { name: "Flutter", color: "#02569B" },
+                            { name: "Dart", color: "#0175C2" },
+                            { name: "Java", color: "#f89820" },
+                            { name: "Spring Boot", color: "#6DB33F" },
+                            { name: "MySQL", color: "#4479A1" },
+                            { name: "Python", color: "#3776AB" },
+                            { name: "OpenStreetMap", color: "#5A9E4B" },
+                            { name: "QGIS", color: "#589632" },
+                            { name: "Git / GitHub", color: "#24292f" }
+                        ],
+                        longDescription: "O GridSight foi desenvolvido pela equipe The Wolf, na Fatec São José dos Campos, em parceria com a Tecsys, que é também a cliente do projeto. O desafio era posicionar o menor número possível de gateways de rádio, aproveitando postes, subestações e chaves que já existem na rede elétrica, para cobrir os sensores de monitoramento de uma região. Importamos dados reais da BDGD, publicada pela ANEEL, por distribuidora, e um algoritmo guloso escolhe os locais candidatos que cobrem a maior parte dos ativos. O cálculo considera o relevo do terreno (SRTM), porque um morro entre o gateway e o ativo derruba o enlace mesmo dentro do alcance. O frontend em Flutter mostra um mapa interativo com ativos, candidatos, gateways, mapa de calor, redundância e cores por distribuidora, e também roda no celular Android. O backend em Spring Boot com MySQL guarda os cenários, que podem ser comparados lado a lado e exportados em PDF.",
+                        contributions: "Atuei como desenvolvedor full-stack. No backend, trabalhei no relevo: o servidor passou a baixar sozinho os mapas de elevação SRTM, sem arquivos copiados à mão, e reduzi a espera da otimização. Também tirei as credenciais do código, usando variáveis de ambiente. Em Python, escrevi o script que baixa os arquivos JSON da BDGD e os transforma em banco de dados MySQL. No frontend em Flutter, corrigi o mapa de calor, completei o mapa com todos os ativos e candidatos, com cores por distribuidora, e fiz o nome da distribuidora aparecer ao tocar em cada ponto. Criei os gráficos que simulam a altura do terreno e o alcance do rádio, o botão de apagar resultados salvos na página de Indicadores e a exportação de quase todos os documentos do aplicativo em PDF. Também gerei o aplicativo Android, instalado por cabo, e organizei o código no GitHub da equipe.",
+                        hardSkills: "Desenvolvimento mobile e web com Flutter e Dart, mapas interativos com flutter_map e OpenStreetMap, gráficos com fl_chart e geração de PDF. Backend em Java com Spring Boot e API REST, modelagem e persistência em MySQL. Tratamento de dados geográficos (BDGD/ANEEL e QGIS) e carga de dados com Python. Análise de relevo com dados SRTM e cálculo de cobertura de rádio, algoritmo guloso de otimização e versionamento com Git e GitHub.",
+                        softSkills: "Por ter sido um trabalho individual, desenvolvi bastante autonomia e autogestão: planejei as entregas, defini as prioridades e conduzi o projeto do início ao fim, sem depender de outra pessoa para destravar uma etapa. Aprendi sozinho tecnologias novas para mim, como Flutter, dados de relevo SRTM e a base geográfica da ANEEL, o que reforçou minha capacidade de estudar de forma independente. Trabalhei sob prazo curto e aprendi a decidir o que entregar primeiro e o que deixar para depois. Exercitei a resiliência e a persistência ao depurar problemas que atravessavam vários serviços ao mesmo tempo, como banco de dados, backend, aplicativo e conexão com o celular, e a manter a calma e a lógica até achar a causa. Desenvolvi atenção a detalhes e responsabilidade com segurança, ao tirar senhas do código e do GitHub. Melhorei minha comunicação técnica ao explicar o trabalho para o parceiro Tecsys e ao documentar o projeto com README, slides e relatórios em PDF. Também usei meu pensamento crítico, herdado da filosofia, para questionar cada resultado do mapa e do algoritmo antes de dá-lo como correto, e me adaptei a mudanças de rumo, como trocar os arquivos de relevo manuais pelo download automático."
                     }
 
                 ]
@@ -379,6 +407,34 @@ const Portfolio = () => {
                         contributions: "I acted as a full stack developer responsible for creating both the interface and the business logic of the application. On the frontend, I developed a modern and fully responsive interface using React and Tailwind CSS, creating reusable components such as management dashboard with informational cards, dynamic tables with filter, sorting and pagination features, complex forms with real-time validation, and modals for specific actions. On the backend, I worked with Express.js and Prisma ORM to create REST routes, implement the data access layer, manage transactions and ensure business validations. I also contributed to the integration between layers through Axios for HTTP requests.",
                         hardSkills: "Building dynamic and responsive interfaces with React using hooks (useState, useEffect, useContext) and efficient componentization, modern and utility-first styling with Tailwind CSS, REST API integration using Axios for asynchronous HTTP requests, route and middleware development with Express.js, data modeling and manipulation with Prisma ORM, validations on both frontend and backend, dynamic filter and data sorting implementation, application state management.",
                         softSkills: "Persistence and determination to overcome technical and organizational challenges, teamwork ability even in difficult contexts, autonomous time and priority management to maintain deliveries on schedule, flexibility to adapt to requirement changes during sprints, effective communication for expectation alignment, proactivity in identifying and solving problems before they become critical impediments, resilience in the face of team integration difficulties."
+                    },
+                    {
+                        id: "gridsight",
+                        title: "GridSight",
+                        subtitle: "Radio Frequency Coverage Planning for Sensor Networks in Power Distribution Systems",
+                        description: "Platform that places the fewest radio gateways using the existing power grid infrastructure, with real BDGD/ANEEL data, SRTM terrain and an interactive map.",
+                        partner: "Tecsys",
+                        period: "2026-2",
+                        role: "Full-Stack Developer, Flutter & Spring Boot",
+                        mediaType: "banner",
+                        media: [
+                            "/gridsight.png"
+                        ],
+                        technologies: [
+                            { name: "Flutter", color: "#02569B" },
+                            { name: "Dart", color: "#0175C2" },
+                            { name: "Java", color: "#f89820" },
+                            { name: "Spring Boot", color: "#6DB33F" },
+                            { name: "MySQL", color: "#4479A1" },
+                            { name: "Python", color: "#3776AB" },
+                            { name: "OpenStreetMap", color: "#5A9E4B" },
+                            { name: "QGIS", color: "#589632" },
+                            { name: "Git / GitHub", color: "#24292f" }
+                        ],
+                        longDescription: "GridSight was developed by the The Wolf team at Fatec São José dos Campos in partnership with Tecsys, which is also the project's client. The challenge was to place the fewest possible radio gateways, using poles, substations and switches that already exist on the power grid, to cover the monitoring sensors of a region. We import real data from BDGD, published by ANEEL, per distribution company, and a greedy algorithm picks the candidate sites that cover most of the assets. The calculation takes terrain into account (SRTM), because a hill between the gateway and the asset breaks the link even within range. The Flutter frontend shows an interactive map with assets, candidates, gateways, heat map, redundancy and colors per distribution company, and also runs on Android phones. The Spring Boot backend with MySQL stores the scenarios, which can be compared side by side and exported to PDF.",
+                        contributions: "I worked as a full-stack developer. On the backend, I worked on terrain: the server now downloads the SRTM elevation maps by itself, with no manually copied files, and I reduced the optimization wait. I also removed credentials from the code, using environment variables. In Python, I wrote the script that downloads BDGD JSON files and turns them into a MySQL database. On the Flutter frontend, I fixed the heat map, completed the map with all assets and candidates, with colors per distribution company, and made the company name appear when tapping each point. I created the charts that simulate terrain height and radio range, the button to delete saved results on the Indicators page, and the PDF export of almost every document in the app. I also built the Android app, installed by cable, and organized the code on the team's GitHub.",
+                        hardSkills: "Mobile and web development with Flutter and Dart, interactive maps with flutter_map and OpenStreetMap, charts with fl_chart and PDF generation. Java backend with Spring Boot and REST API, modeling and persistence in MySQL. Geographic data handling (BDGD/ANEEL and QGIS) and data loading with Python. Terrain analysis with SRTM data and radio coverage calculation, greedy optimization algorithm and version control with Git and GitHub.",
+                        softSkills: "Because this was individual work, I developed a lot of autonomy and self-management: I planned the deliveries, set the priorities and led the project from start to finish, without depending on anyone to unblock a stage. I taught myself technologies that were new to me, such as Flutter, SRTM terrain data and the ANEEL geographic database, which strengthened my ability to study independently. I worked under a short deadline and learned to decide what to deliver first and what to leave for later. I exercised resilience and persistence when debugging problems that crossed several services at once, such as the database, backend, app and phone connection, and to keep calm and logical until I found the cause. I developed attention to detail and responsibility for security, by removing passwords from the code and from GitHub. I improved my technical communication by explaining the work to our partner Tecsys and by documenting the project with a README, slides and PDF reports. I also used my critical thinking, inherited from philosophy, to question every result of the map and the algorithm before accepting it as correct, and I adapted to changes of direction, such as replacing manual terrain files with automatic download."
                     }
 
                 ]
@@ -878,12 +934,16 @@ const Portfolio = () => {
                                 <div className="h-64 relative overflow-hidden">
                                     {project.mediaType === 'logo' ? (
                                         <EnviroSenseLogo />
+                                    ) : project.mediaType === 'banner' ? (
+                                        <div className="w-full h-full flex items-center justify-center" style={{ background: '#06182c' }}>
+                                            <img src={project.media[0]} alt={project.title} className="h-full w-full object-contain" />
+                                        </div>
                                     ) : project.mediaType === 'video' ? (
                                         <VideoPlayer src={project.media[0]} alt={project.title} />
                                     ) : (
                                         <ImageCarousel images={project.media} projectId={project.id} />
                                     )}
-                                    {project.mediaType !== 'logo' && (
+                                    {project.mediaType !== 'logo' && project.mediaType !== 'banner' && (
                                         <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex items-end p-6">
                                             <div>
                                                 <h3 className="text-3xl font-bold text-white mb-2">{project.title}</h3>
@@ -901,6 +961,12 @@ const Portfolio = () => {
 
                                 {/* Conteúdo Completo */}
                                 <div className="p-8 space-y-6">
+                                    {project.mediaType === 'banner' && (
+                                        <div>
+                                            <h3 className="text-3xl font-bold text-purple-400 mb-2">{project.title}</h3>
+                                            <p className={isDarkTheme ? 'text-gray-300' : 'text-gray-700'}>{project.subtitle}</p>
+                                        </div>
+                                    )}
                                     {/* Info Grid */}
                                     <div className="grid md:grid-cols-3 gap-4">
                                         <div className={`p-4 rounded-lg ${isDarkTheme ? 'bg-gray-700/50' : 'bg-white/70'}`}>
@@ -975,6 +1041,7 @@ const Portfolio = () => {
                                             href={
                                                 project.id === 'envirosense' ? 'https://github.com/lone-wolf-fatec/EnviroSense/' :
                                                 project.id === 'sidequest' ? 'https://github.com/Syntax-Fatec-SJC' :
+                                                    project.id === 'gridsight' ? 'https://github.com/the-wolf-fatec/GridSight' :
                                                     project.id === 'smartfarm' ? 'https://github.com/carlosintrieri/DSM1-SmartFarm-Primeira-API' :
                                                         'https://github.com/carlosintrieri/DSM2-inv.sort-Segunda-API'
                                             }
